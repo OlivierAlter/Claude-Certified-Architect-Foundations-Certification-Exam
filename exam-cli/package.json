@@ -1,0 +1,17 @@
+{
+  "name": "cert-exam-cli",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deterministic CLI runner for the Claude Certified Architect - Foundations practice exam.",
+  "type": "module",
+  "bin": {
+    "cert-exam": "bin/exam.js"
+  },
+  "scripts": {
+    "exam": "node bin/exam.js",
+    "parse": "node scripts/parse-exam.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
