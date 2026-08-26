@@ -71,6 +71,38 @@ The skill will:
 
 ---
 
+## Run the Exam Interactively with Node
+
+If you want to save your tokens, and run a faster experience with the exam. This is a Node.js CLI that uses allows you to do that.
+
+1. Navigate to the exam-cli folder and install dependencies:
+```bash
+cd exam-cli
+npm install
+```
+
+2. Run the exam:
+```bash
+npm run examl-cli
+```
+
+3. You will be prompted with a few of configuration questions:
+```bash
+# How many questions? [10 / 20 (default) / 40 / all]:
+> 
+
+# Domain focus? [all (default) / 1 (Agentic Architecture) / 2 (Tool Design & MCP) / 3 (Claude Code Config) / 4 (Prompt Engineering) / 5 (Context Mgmt)]:
+> 
+
+# Feedback mode? [each (default) / end]:
+> 
+
+```
+
+4. Enjoy
+
+
+
 ## What the Exam Covers
 
 Questions are drawn from 6 realistic production scenarios:
