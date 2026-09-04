@@ -93,3 +93,7 @@ Based on the official *Claude Certified Architect – Foundations Certification 
 ## Disclaimer
 
 This is an unofficial community resource. It is not affiliated with or endorsed by Anthropic. The certification exam itself is administered separately by Anthropic.
+
+## See also
+
+- [Free timed practice exams for all four Claude certifications](https://youraidept.com/network/claude-certification-practice-exam): full-length mocks drawn to the published domain weights, scored against the 720 pass mark with a per-domain breakdown and explanations. 333 original questions, no sign-up, from YAID, a Claude Partner Network firm.
